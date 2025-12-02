@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greenden</title>
+
+        <!-- tailwind css cdn link -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+
+</head>
+<body>
+    <!-- nav bar -->
+      <nav class="bg-green-100 p-3 flex items-center justify-between shadow-xl sticky top-0 z-10 ">
+        <h1 class="text-2xl"> Greenden</h1>
+
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+            class="size-6 md:hidden">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+        </svg>
+
+        <ul class="gap-5 text-grey-600 hidden md:flex">
+            <li>
+                <a class="hover:underline  hover:text-black" href="index.html">Home</a>
+            </li>
+
+            <li>
+                <a class="hover:underline  hover:text-black" href="#">Products</a>
+            </li>
+
+            <li>
+                <a class="hover:underline hover:text-black" href="contact.html">Contact </a>
+            </li>
+        </ul>
+    </nav>
+
+<!-- Product section -->
+   <section class="p-4 text-center">
+        <h1 class="font-bold mt-5 text-3xl">Our Products</h1>
+         <input type="text" placeholder="Search for a Product..." class="border border-black p-3 m-3" style="width:80%;">
+        <button class="bg-green-400 text-white border border-green-700 p-3 m-1">Search</button>
+        <div class="grid grid-cols-2 md:grid-cols-4 mt-5 gap-5" >
+           <div>
+            <img src="./images/bestseller1.png" class="inline hover:shadow-xl transform hover:-translate-y-2 ">
+            <h1>Rose Plant</h1>
+            <p>$3.4</p>
+           </div> 
+
+           <div >
+            <img src="./images/bestseller2.png" class="inline hover:shadow-xl transform hover:-translate-y-2" >
+            <h1>Happy Plant  </h1>
+            <p>$2.7</p>
+           </div> 
+
+           <div>
+            <img src="./images/bestseller3.png" class="inline hover:shadow-xl transform hover:-translate-y-2">
+            <h1>Daisy Plant</h1>
+            <p>$4.2</p>
+           </div> 
+
+           <div>
+            <img src="./images/bestseller4.png" class="inline hover:shadow-xl transform hover:-translate-y-2">
+            <h1>Purple Rose</h1>
+            <p>$3.2</p>
+           </div>
+
+            <div>
+            <img src="./images/bestseller5.png" class="inline hover:shadow-xl transform hover:-translate-y-2">
+            <h1>Red Rose</h1>
+            <p>$2.2</p>
+           </div>
+
+            <div>
+            <img src="./images/bestseller6.png" class="inline hover:shadow-xl transform hover:-translate-y-2">
+            <h1>Money Plant</h1>
+            <p>$4.3</p>
+           </div>
+
+            <div>
+            <img src="./images/bestseller7.png" class="inline hover:shadow-xl transform hover:-translate-y-2">
+            <h1>Lucky Plant</h1>
+            <p>$3.8</p>
+           </div>
+
+            <div>
+            <img src="./images/bestseller8.png" class="inline hover:shadow-xl transform hover:-translate-y-2">
+            <h1>Happy Virus</h1>
+            <p>$4.6</p>
+           </div>
+           
+        </div>
+    </section>
+
+     <!-- Footer -->
+     <section class="bg-green-100 p-10 flex flex-col gap-5">
+        <h1 class="text-4xl font-bold">Greenden</h1>
+        <p>The Standard chunk of Lorem ipsum dolor sit amet consectetur  debitis quas!</p>
+        <p>© 2021 Greensay.com</p>
+     </section>
+
+</body>
+</html>
